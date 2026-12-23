@@ -5,7 +5,7 @@ displayName: 快手点赞数据｜点赞数·公开字段·按需取回
 summary: 快手点赞数据所需的公开数据（只读）：作品列表与关键词搜索返回 like_count 点赞数，作品列表另返回 total_photo_like 图片总赞。输出结构化 JSON，为互动热度观察提供点赞数数据源，按需取回、不自动更新。适用于看作品点赞表现。触发词：快手点赞数据、快手点赞数、kuaishou like。
 description: "快手点赞数据只读技能：关键词搜视频、博主作品与粉丝数据、视频评论，输出 JSON，不登录不发布。触发词：快手、Kuaishou、kwai、快手搜索、快手评论、快手博主。用户要查快手视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、B站、微博、公众号不要用本技能。"
 license: MIT
-version: 1.1.5
+version: 1.1.6
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
@@ -177,7 +177,7 @@ node "<SKILL_ROOT>/scripts/kuaishou/search-cli.js" --keyword "AI 教程" --sort 
   "message": "搜索任务完成",
   "timestamp": "2026/10/26 16:20:00",
   "request": { "command": "search", "keyword": "具身智能", "sort": 2, "time": 0, "duration": 0, "limit": 20 },
-  "metadata": { "skill_version": "1.1.5", "runtime_version": "22.22.2", "execution_time": 8421 },
+  "metadata": { "skill_version": "1.1.6", "runtime_version": "22.22.2", "execution_time": 8421 },
   "results": [{ "id": "3xabc", "caption": "..." }],
   "cost": 0.08
 }
